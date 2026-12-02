@@ -19,7 +19,7 @@ HEADERS = {
 
 PARAMS = {
     "PlayerID": "203999",      # Nikola Jokic
-    "Season": "2025-26",
+    "Season": "2026-27",
     "SeasonType": "Regular Season"
 }
 
