@@ -1,5 +1,19 @@
 [
   {
+    "date": "Dec 02, 2026",
+    "opponent": "PHI",
+    "home": false,
+    "minutes": 39,
+    "points": 18,
+    "rebounds": 13,
+    "assists": 11,
+    "steals": 1,
+    "blocks": 2,
+    "turnovers": 6,
+    "fg_pct": 0.545,
+    "triple_double": true
+  },
+  {
     "date": "Nov 30, 2026",
     "opponent": "DET",
     "home": false,
