@@ -1,5 +1,19 @@
 [
   {
+    "date": "Dec 06, 2026",
+    "opponent": "SAC",
+    "home": true,
+    "minutes": 35,
+    "points": 30,
+    "rebounds": 13,
+    "assists": 10,
+    "steals": 1,
+    "blocks": 1,
+    "turnovers": 3,
+    "fg_pct": 0.522,
+    "triple_double": true
+  },
+  {
     "date": "Dec 02, 2026",
     "opponent": "PHI",
     "home": false,
