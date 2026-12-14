@@ -1,5 +1,19 @@
 [
   {
+    "date": "Dec 12, 2026",
+    "opponent": "UTA",
+    "home": false,
+    "minutes": 30,
+    "points": 19,
+    "rebounds": 5,
+    "assists": 10,
+    "steals": 3,
+    "blocks": 0,
+    "turnovers": 4,
+    "fg_pct": 0.643,
+    "triple_double": false
+  },
+  {
     "date": "Dec 10, 2026",
     "opponent": "GSW",
     "home": false,
