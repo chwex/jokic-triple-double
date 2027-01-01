@@ -1,5 +1,19 @@
 [
   {
+    "date": "Dec 31, 2026",
+    "opponent": "MIN",
+    "home": false,
+    "minutes": 30,
+    "points": 19,
+    "rebounds": 10,
+    "assists": 3,
+    "steals": 2,
+    "blocks": 0,
+    "turnovers": 3,
+    "fg_pct": 0.583,
+    "triple_double": false
+  },
+  {
     "date": "Dec 28, 2026",
     "opponent": "MIN",
     "home": true,
